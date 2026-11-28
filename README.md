@@ -549,6 +549,8 @@ Tools and platforms for agent observability, evaluation, and reliability. An ins
 
 ---
 
+**\[Python\] agentest** ([srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)): AiEnsured agentest, an Agentic AI Testing platform; an offline command-line tool and Python library that judges a recorded OpenTelemetry trace of an agent run with 165 deterministic tests covering tool calls, arguments, order, and whether a "done" reply was backed by an action, and reports pass, fail or n/a with an evidence line, with no LLM judge. Apache-2.0, 2026-present.
+
 ## Standards and Governance
 
 Standards and governance instruments for agent reliability and accountability. Papers appear first, then the standards and frameworks.
