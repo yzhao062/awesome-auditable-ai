@@ -368,6 +368,8 @@ Every component above is also listed in the topical section it belongs to, under
 
 **\[Python\] EPI (epi-recorder)** ([mohdibrahimaiml/epi-recorder](https://github.com/mohdibrahimaiml/epi-recorder)): records one AI decision as a portable `.epi` file with hash-chained steps, an Ed25519-signed manifest of SHA-256 file hashes, and optional RFC 3161 timestamps, all checkable offline without an account or server, and an optional customer-side witness log flags received records that differ from the reported version or were never reported, plus gaps in the sealing sequence. Apache-2.0, 2025-present.
 
+**\[JavaScript\] minerva-verify** ([dwaynewyj/minerva-verify](https://github.com/dwaynewyj/minerva-verify)): offline verifier for evidence packets exported from MINERVA, a commercial model and AI governance record, that recomputes the hash-chained ledger and every file hash, checks RFC 3161 time-stamp receipts and Ed25519-signed checkpoints, and replays each AI agent's decision chain, with Node.js alone and no network call or account; a pass shows the exported record is intact, not that it captured every action. Apache-2.0, 2026-present.
+
 ---
 
 ## Security Auditing and Scanners
