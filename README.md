@@ -418,7 +418,7 @@ Risks that arrive through the tool and skill supply chain rather than through th
 
 **\[TypeScript\] Ironheights** ([Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights)): local static scanner that grades AI agent skills (SKILL.md folders for OpenClaw, Claude Code, Codex, and Cursor) and MCP server configurations and tool definitions before install, flagging instruction override, hidden text, credential reads, exfiltration, and persistence patterns, and that records approved skills so later changes surface as drift. It also runs as an MCP server and a GitHub Action. Apache-2.0, 2026-present.
 
-**\[Go\] DevLab MCP Scanner** ([devlab-group/mcp-scanner](https://github.com/devlab-group/mcp-scanner)): static and live security scanner for MCP servers that reads source trees in Go, Python, JavaScript, TypeScript, Java, and Rust, npm and PyPI packages, and running servers, traces tool inputs to command, file, and network sinks, flags servers that accept requests without authentication and poisoned tool descriptions, and reports what it could not check, so a SAFE verdict means the analysis ran. Apache-2.0, 2026-present.
+**\[Go\] DevLab MCP Scanner** ([devlab-group/mcp-scanner](https://github.com/devlab-group/mcp-scanner)): static and live security scanner for MCP servers that traces tool inputs to command, file, and network sinks in source trees in Go, Python, JavaScript, TypeScript, Java, and Rust and in npm and PyPI packages, checks whether running servers enforce authentication, flags poisoned tool descriptions, and reports what it could not check, so a SAFE verdict means the analysis ran. Apache-2.0, 2026-present.
 
 ---
 
