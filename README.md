@@ -418,6 +418,8 @@ Risks that arrive through the tool and skill supply chain rather than through th
 
 **\[TypeScript\] Ironheights** ([Frank-Masciopinto/ironheights](https://github.com/Frank-Masciopinto/ironheights)): local static scanner that grades AI agent skills (SKILL.md folders for OpenClaw, Claude Code, Codex, and Cursor) and MCP server configurations and tool definitions before install, flagging instruction override, hidden text, credential reads, exfiltration, and persistence patterns, and that records approved skills so later changes surface as drift. It also runs as an MCP server and a GitHub Action. Apache-2.0, 2026-present.
 
+**\[TypeScript\] whatileaked** ([selan-ai/whatileaked](https://github.com/selan-ai/whatileaked)): scans local Claude Code, Codex and Cursor transcripts for credentials already sent to the model, using the gitleaks rule set, with no network access and zero dependencies. MIT-licensed, 2026-present.
+
 ---
 
 ## Datasets and Benchmarks
