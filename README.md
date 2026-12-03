@@ -372,6 +372,8 @@ Every component above is also listed in the topical section it belongs to, under
 
 **\[Python\] Parley** ([5uper0/parley](https://github.com/5uper0/parley)): library and stdio MCP server for decisions among several owners' agents that enforces each owner's hard constraints in code outside the model, picks the max-min winner from masked accept or reject verdicts or reports a deadlock, and lets each owner recompute the winner from the recorded verdicts, detect changes to the transcript against a separately kept SHA-256 digest, and replay their own constraints locally; keeping owners' constraint sheets private from each other requires one HTTP process per owner. Apache-2.0, 2026-present.
 
+**\[Go\] punchtape** ([neurophant/punchtape](https://github.com/neurophant/punchtape)): external state machine that records a coding agent's task as an audit trail, where the human's words are the demands and the machine itself runs the declared checks, sealing a checksummed finish only when all of them pass. MIT-licensed, 2026-present.
+
 ---
 
 ## Security Auditing and Scanners
