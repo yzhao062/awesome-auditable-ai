@@ -559,6 +559,8 @@ Tools and platforms for agent observability, evaluation, and reliability. An ins
 
 **\[Python\] agentest** ([srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest)): offline command-line tool and Python library that checks a recorded OpenTelemetry GenAI trace of an agent run, optionally with its A2A AgentCard and MCP tool list, against 130 default deterministic checks plus opt-in ones (no LLM judge) on tool calls, arguments, ordering, prompt injection, and whether a completion reply is backed by an action, reporting each check's status with supporting detail. Apache-2.0, 2026-present.
 
+**\[TypeScript\] LEEVAR Battery** ([forevercrab321-svg/leevar-battery](https://github.com/forevercrab321-svg/leevar-battery)): Deno command-line tool that grades an AI agent's recorded work samples on 18 behavior tests across six dimensions, using a judge model the user chooses (a local Ollama model needs no key), so a score is the judge's read of the samples supplied. A test the samples cannot evidence is reported as NOT TESTED and left out of the grade, no grade is issued unless at least 13 of the 18 tests are evidenced, and each failing test gets a fix section with the likely cause, the layer to change, and how to re-check. A separate offline command reads Python, TypeScript, and JavaScript source for five fault patterns by pattern matching, with possible false alarms. MIT-licensed, 2026-present.
+
 ---
 
 ## Standards and Governance
