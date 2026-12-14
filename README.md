@@ -301,6 +301,8 @@ Every component above is also listed in the topical section it belongs to, under
 
 **\[Tool\] LlamaFirewall** ([meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama)): a layered guardrail framework combining PromptGuard 2 for jailbreak and injection detection, AlignmentCheck as an experimental chain-of-thought auditor that inspects agent reasoning for goal hijacking, and CodeShield static analysis across 8 languages for insecure generated code. Llama 3.2 Community License, which restricts redistribution and is not an OSI-approved open-source license, 2023-present. [\[Paper\]](https://arxiv.org/abs/2505.03574) (Preprint 2025)
 
+**\[JavaScript, CLI\] au-health-ndis-ai-privacy** ([jeremy665/au-health-ndis-ai-privacy](https://github.com/jeremy665/au-health-ndis-ai-privacy)): zero-dependency Node.js CLI and ES module for Australian healthcare and NDIS AI workflows that deterministically screens Privacy Act 1988 (APP 3, APP 8, APP 1.7-1.9) and TGA SaMD boundaries, exits with status code 2 on red-line violations, redacts Medicare/IHI/NDIS identifiers pre-inference, and exports 7-control audit registers in CSV. MIT-licensed, 2026-present. [\[Project\]](https://theaiconsultancy.com.au/ndis-healthcare-ai-privacy-benchmark-australia/)
+
 ---
 
 ## Audit Trails and Decision Records
