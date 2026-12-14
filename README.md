@@ -561,6 +561,8 @@ Tools and platforms for agent observability, evaluation, and reliability. An ins
 
 **\[TypeScript\] LEEVAR Battery** ([forevercrab321-svg/leevar-battery](https://github.com/forevercrab321-svg/leevar-battery)): Deno CLI that evaluates agent work samples with a user-selected judge across 18 tests in six dimensions, withholding a grade below 67% evidence coverage after excluding judge errors (normally 13 of 18 required) and skipping six source-dependent tests when transcript text matches tool-output markers, which prevents those transcripts from earning a grade. The tuned prompt set is private, and the bundled GitHub Action sends transcripts to the maker's hosted service by default. MIT-licensed, 2026-present.
 
+**\[Python, JavaScript\] Eval Coverage Check** ([hermes-labs-ai/eval-coverage-check](https://github.com/hermes-labs-ai/eval-coverage-check)): offline command-line tool and library that checks an Inspect AI evaluation log, including logs of tool-using agent runs, against a user-supplied list of planned cases and counts missing, errored, and unscored cases separately from scored failures; a `pair` command counts correct-to-incorrect and incorrect-to-correct changes between two logs on the same list. It reads per-case scores and errors, not agent trajectories, and does not judge whether a score is right. Logs must come from Inspect AI 0.3.295 or 0.3.297 and stay within 20 MiB uncompressed. MIT-licensed, 2026-present.
+
 ---
 
 ## Standards and Governance
