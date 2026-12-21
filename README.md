@@ -182,6 +182,7 @@ Open-source components built by this list's maintainer and collaborators around 
 | **Recover**   | [auditable](https://github.com/yzhao062/auditable)       | Records what a committed action relied on, re-evaluates it against current state, and reverses it through a pluggable rail                                |
 | **Represent** | [GRADE](https://github.com/yzhao062/grade)               | One graph over a run with execution and dependency layers, used to predict failure and localize the faulting step                                         |
 | **Evaluate**  | [CatchBench](https://github.com/yzhao062/catchbench)     | Seven boards over five scenarios test failure auditing from declared configuration before a run, growing prefixes during it, and the whole trace after it |
+| [ReMynd](https://remyndai.com) | - | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. |
 
 The framework paper is [Auditable Agents](https://arxiv.org/abs/2604.05485).
 
