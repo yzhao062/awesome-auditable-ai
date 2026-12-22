@@ -567,6 +567,8 @@ Tools and platforms for agent observability, evaluation, and reliability. An ins
 
 **\[JavaScript\] Workgrade evaluation harness** ([WorkgradeAI/workgrade-benchmarks](https://github.com/WorkgradeAI/workgrade-benchmarks)): offline Node.js grader and 72 open synthetic business cases that check an agent's supplied tool calls, answers, and final state against deterministic assertions and hard policy gates, such as paying an invoice without approval, which score zero locally; it runs no agent, the reviewed Wave 1 scores add rubric reviews and cap such a breach at 49 of 100, and 168 of the 240 authored cases are held out by its maker, Utlyze. MIT-licensed code, CC BY 4.0 public cases and score catalog, 2026-present.
 
+**\[Python\] agent-runtime-integrity-bench** ([tonydzi/agent-runtime-integrity-bench](https://github.com/tonydzi/agent-runtime-integrity-bench)): local harness that injects concurrent appends, concurrent closes, writes after close, and redelivered batches into four session-memory backends of the OpenAI Agents SDK and records in a JSON report whether each invariant held, was violated, or does not apply, without model calls; a violation can reflect semantics the library leaves to the caller rather than a defect. MIT-licensed, 2026-present.
+
 ---
 
 ## Standards and Governance
