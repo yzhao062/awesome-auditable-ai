@@ -567,6 +567,8 @@ Tools and platforms for agent observability, evaluation, and reliability. An ins
 
 **\[JavaScript\] Workgrade evaluation harness** ([WorkgradeAI/workgrade-benchmarks](https://github.com/WorkgradeAI/workgrade-benchmarks)): offline Node.js grader and 72 open synthetic business cases that check an agent's supplied tool calls, answers, and final state against deterministic assertions and hard policy gates, such as paying an invoice without approval, which score zero locally; it runs no agent, the reviewed Wave 1 scores add rubric reviews and cap such a breach at 49 of 100, and 168 of the 240 authored cases are held out by its maker, Utlyze. MIT-licensed code, CC BY 4.0 public cases and score catalog, 2026-present.
 
+**\[TypeScript, Python\] traceroot** ([traceroot-ai/traceroot](https://github.com/traceroot-ai/traceroot)): open-source platform that records every model call and tool call of an AI agent as traces with inputs, outputs, latency, and cost, runs LLM-judge detectors that flag production runs that miss the mark and group them for review, and runs evaluations against versioned datasets; self-hostable with Docker, with Python and TypeScript SDKs and a read-only MCP server. Apache-2.0 core with separately licensed `ee/` directories, 2025-present.
+
 ---
 
 ## Standards and Governance
