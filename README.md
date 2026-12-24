@@ -376,6 +376,8 @@ Every component above is also listed in the topical section it belongs to, under
 
 **\[Python, Rust\] NeoMundi Evidence Verify** ([neomundi-io/neomundi-evidence-gateway](https://github.com/neomundi-io/neomundi-evidence-gateway)): offline verifier, also on PyPI as `neomundi-evidence-verify`, that checks evidence archives exported by NeoMundi's closed-source engine for consistent digests, detached Ed25519 attestations against NeoMundi-governed keys, and the digests bound in OpenTimestamps proofs; a run reports which checks passed and which were not tested, authenticating an archive requires a trusted signature and a match to its signed digest, and no check shows that the record is complete or its answers true. Apache-2.0 verifier, with the specification, conformance corpus, OpenTimestamps examples, and trust store published with rights reserved, 2026-present.
 
+**\[Go\] OneDroid Indie** ([OneDro1d/onedroid-indie](https://github.com/OneDro1d/onedroid-indie)): local CLI that records Claude Code sessions through hooks in a signed, append-only record and, at the end of a turn, checks the claims the agent hands over against that record, sending disproven or unproven ones back to the agent at most twice per prompt. A mark on a sentence of the agent's reply can be a false alarm, and the signing key is kept in the user's home folder, so an agent running as that user can reach it. Apache-2.0, 2026-present.
+
 ---
 
 ## Security Auditing and Scanners
