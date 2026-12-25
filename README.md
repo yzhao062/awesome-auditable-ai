@@ -426,6 +426,8 @@ Risks that arrive through the tool and skill supply chain rather than through th
 
 **\[TypeScript\] whatileaked** ([selan-ai/whatileaked](https://github.com/selan-ai/whatileaked)): offline scanner with no runtime dependencies that checks the local transcripts, prompt histories, and instruction and memory files of seven coding agents (Claude Code, Codex, Cursor, opencode, Kilo Code, Cline, and Gemini CLI) for credentials, using the gitleaks rule set, and reports each finding masked without printing the secret; a separate `wipe` command redacts matches in supported text files after the user types a confirmation. Reading opencode and Kilo Code session databases requires Node 22.13 or newer, and `wipe` leaves those databases untouched. Cursor's older Ask-mode chats are not scanned, and Selan, the maker of whatileaked, sells a redaction proxy. MIT-licensed, 2026-present.
 
+**\[Python\] Sunglasses** ([sunglasses-dev/sunglasses](https://github.com/sunglasses-dev/sunglasses)): local pattern-based scanner that checks text, files, and MCP tool metadata for prompt injection, tool poisoning, and credential exfiltration before an agent reads them, with a CLI, a Python API, a Claude Code hook, an MCP server, and an MCP stdio proxy. It is in beta, and its site publishes what it misses and which honest pages it stops. MIT-licensed, 2026-present.
+
 ---
 
 ## Datasets and Benchmarks
