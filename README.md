@@ -567,6 +567,8 @@ Tools and platforms for agent observability, evaluation, and reliability. An ins
 
 **\[JavaScript\] Workgrade evaluation harness** ([WorkgradeAI/workgrade-benchmarks](https://github.com/WorkgradeAI/workgrade-benchmarks)): offline Node.js grader and 72 open synthetic business cases that check an agent's supplied tool calls, answers, and final state against deterministic assertions and hard policy gates, such as paying an invoice without approval, which score zero locally; it runs no agent, the reviewed Wave 1 scores add rubric reviews and cap such a breach at 49 of 100, and 168 of the 240 authored cases are held out by its maker, Utlyze. MIT-licensed code, CC BY 4.0 public cases and score catalog, 2026-present.
 
+**\[Rust\] ZAL** ([ZerologCH/zal](https://github.com/ZerologCH/zal)): early-stage typed language and VM for agent workflows that rejects undeclared tool capabilities at compile time, sends each side effect through an external authorization point, and can journal completed checkpoint steps to an append-only JSONL file that is replayed on resume; journal entries are not signed or hash-chained. BSL 1.1 source-available (converts to Apache 2.0 after 4 years), 2026-present.
+
 ---
 
 ## Standards and Governance
