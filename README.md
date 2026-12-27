@@ -417,6 +417,8 @@ Risks that arrive through the tool and skill supply chain rather than through th
 
 **\[Python\] agent-audit** ([HeadyZhang/agent-audit](https://github.com/HeadyZhang/agent-audit)): static security scanner for LLM agents that flags prompt-injection sinks, audits MCP configuration, and runs tool-boundary taint analysis. Its rules map to the OWASP Agentic Top 10 (2026), and it supports LangChain, CrewAI, and AutoGen. MIT-licensed, 2026-present.
 
+**\[JavaScript\] ToolShield Audit** ([lazarus426666/toolshield-audit](https://github.com/lazarus426666/toolshield-audit)): zero-dependency scanner for MCP and AI agent configurations, available as a CLI, MCP server, and web app, with SARIF output and a GitHub Action. MIT-licensed, 2026-present.
+
 **\[Python\] garak** ([NVIDIA/garak](https://github.com/NVIDIA/garak)): an LLM vulnerability scanner that probes a model or any REST-accessible endpoint for prompt injection, jailbreaks, data leakage, and toxic generation, with detectors that score each probe. Apache-2.0, 2023-present.
 
 **\[Python\] Agentic Radar** ([splx-ai/agentic-radar](https://github.com/splx-ai/agentic-radar)): open-source scanner that maps agentic workflows through static analysis, detects MCP servers and tools, and reports OWASP-aligned vulnerabilities. It supports LangGraph, CrewAI, OpenAI Agents, AutoGen, and n8n. Apache-2.0, 2025 (last commit 2025-11-27).
