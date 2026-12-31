@@ -531,6 +531,8 @@ Tools and platforms for agent observability, evaluation, and reliability. An ins
 
 **\[Python, TypeScript\] Laminar** ([lmnr-ai/lmnr](https://github.com/lmnr-ai/lmnr)): OpenTelemetry-native agent observability with Signals that track a behavior described in plain English, such as an agent stuck in a loop, and alert on it across runs, plus SQL queries over span data. Apache-2.0, 2024-present.
 
+**\[Python, TypeScript\] LangWatch** ([langwatch/langwatch](https://github.com/langwatch/langwatch)): self-hostable platform that records agent traces over OpenTelemetry (OTLP over HTTP), scores them with evaluators, and tests agents end to end with simulated users over many turns. Apache-2.0 core with a commercially licensed enterprise folder, 2023-present.
+
 **\[Python\] TruLens** ([truera/trulens](https://github.com/truera/trulens)): OpenTelemetry-native evaluation recording latency, tokens, and cost per step, with seven agent-specific evaluators covering plan adherence, plan quality, tool selection, tool calling, execution efficiency, logical consistency, and external tool reliability. MIT-licensed, 2020-present.
 
 **\[Python, TypeScript\] E2B** ([e2b-dev/E2B](https://github.com/e2b-dev/E2B)): runs AI-generated code in isolated cloud sandboxes so an unsafe action is contained rather than executed on the host, with Terraform-based self-hosting. Apache-2.0, 2023-present.
