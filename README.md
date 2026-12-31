@@ -300,6 +300,8 @@ Every component above is also listed in the topical section it belongs to, under
 
 **\[Tool\] LlamaFirewall** ([meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama)): a layered guardrail framework combining PromptGuard 2 for jailbreak and injection detection, AlignmentCheck as an experimental chain-of-thought auditor that inspects agent reasoning for goal hijacking, and CodeShield static analysis across 8 languages for insecure generated code. Llama 3.2 Community License, which restricts redistribution and is not an OSI-approved open-source license, 2023-present. [\[Paper\]](https://arxiv.org/abs/2505.03574) (Preprint 2025)
 
+**\[JavaScript\] TxGuard** ([idioma/txguard](https://github.com/idioma/txguard)): MCP server and HTTP API that simulates AI agents' unsigned EVM and Solana transactions and returns ALLOW, WARN or BLOCK decisions with reasons based on token risks and wallet policies. MIT, 2026-present. [\[Project\]](https://txguard.app)
+
 ---
 
 ## Audit Trails and Decision Records
