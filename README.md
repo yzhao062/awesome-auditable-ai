@@ -379,6 +379,8 @@ Every component above is also listed in the topical section it belongs to, under
 
 **\[Rust, Python\] AIGov Core** ([AIGovDev/aigov-core](https://github.com/AIGovDev/aigov-core)): evaluates configured governance rules against supplied evidence and exports a decision record with a checkable hash chain. AGPL-3.0, 2026-present.
 
+**\[Go, TypeScript\] Caprock** ([dspv/caprock](https://github.com/dspv/caprock)): desktop app and local daemon that record the prompts, replies, and tool calls of Claude Code, Codex, OpenCode, and other coding agents in a local SQLite database, which keeps them after Claude Code's own transcript cleanup. For post-hoc review, sessions can be searched and exported as one row per turn and tool call in TSV, CSV, or JSON Lines; costs are list-price estimates, and turns whose model has no known price stay unpriced. The records are neither signed nor hash-chained, and the user can remove a session. Apache-2.0, 2026-present.
+
 ---
 
 ## Security Auditing and Scanners
@@ -436,6 +438,8 @@ Risks that arrive through the tool and skill supply chain rather than through th
 ## Datasets and Benchmarks
 
 **\[Python\] CatchBench** ([yzhao062/catchbench](https://github.com/yzhao062/catchbench)): benchmark for auditing agent failures from declared configurations before a run, growing trace prefixes during a run, and complete traces after a run, with seven boards over five scenarios for over-privilege, fault localization, failure detection, cause attribution, injected-fault localization, streaming early warning, and online stale-state detection. MIT-licensed code, 2026-present. [\[Paper\]](https://arxiv.org/abs/2608.22808) (Preprint 2026)
+
+**\[Python\] FinAudit-Benchmark** ([robertmtolan/FinAudit-Benchmark](https://github.com/robertmtolan/FinAudit-Benchmark)): benchmark that checks AI agents' answers and citations against pinned regulatory filings and records silent failures and abstentions. MIT-licensed code, 2026-present.
 
 | Resource                                                                                                                                                              | Venue                                                  | Summary                                                                                                                                                                                                                                                                                                                                                                | Links                                                                                                                                                                                       |
 | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
