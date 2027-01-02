@@ -590,6 +590,8 @@ Tools and platforms for agent observability, evaluation, and reliability. An ins
 
 **\[Python\] FinAudit-Benchmark** ([robertmtolan/FinAudit-Benchmark](https://github.com/robertmtolan/FinAudit-Benchmark)): evaluates agents on paired answerable and unanswerable questions about SEC filings and records silent failures and abstentions. Its harness credits a numeric answer only if it matches an accepted value and a verbatim filing quote contains a matching number. Live agent runs require pinned filing copies absent from the repository. The pairs lack independent annotator sign-off. MIT-licensed code, 2026-present.
 
+**\[Python\] noveum-trace** ([Noveum/noveum-trace](https://github.com/Noveum/noveum-trace)): tracing SDK that records LLM calls, tool calls, and agent steps, with integrations for LangChain, LangGraph, CrewAI, LlamaIndex, LiveKit, Pipecat, and the OpenAI Agents SDK; traces go by default to the Noveum platform, a closed-source managed service. Apache-2.0 SDK, 2025-present.
+
 ---
 
 ## Standards and Governance
