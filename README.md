@@ -435,6 +435,8 @@ Risks that arrive through the tool and skill supply chain rather than through th
 
 **\[Python\] Sunglasses** ([sunglasses-dev/sunglasses](https://github.com/sunglasses-dev/sunglasses)): local pattern scanner for signs of prompt injection, tool poisoning, and data exfiltration in text, files and MCP tool metadata. This beta scanner can miss attacks and flag benign pages. MIT-licensed, 2026-present.
 
+**\[Python\] RemMap** ([remmapai/remmap](https://github.com/remmapai/remmap)): local static analysis tool that audits AI agents, MCP configurations, and agent skills for security issues and identifies context and token optimization opportunities. MIT, 2026-present.
+
 ---
 
 ## Datasets and Benchmarks
